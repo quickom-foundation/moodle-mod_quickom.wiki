@@ -10,6 +10,7 @@ Configurations for the Quickom plugin can be found at: **Site Administration** >
 
 
 **Default Quickom settings**
+
 These settings define the defaults for all new Quickom classrooms.
 
 | Setting  | Description | Default |
