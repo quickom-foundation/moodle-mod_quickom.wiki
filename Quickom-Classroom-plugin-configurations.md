@@ -1,5 +1,7 @@
 Configurations for the Quickom plugin can be found at: **Site Administration** > **Plugins** > **Plugins overview** > **Activity modules** > **Quickom classroom**
 
+![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/2506/20200703%20170048%20001.png)
+
 | Setting  | Description | Default |
 | ------------- | ------------- | ------------- |
 | Quickom API key  | Get your API key from here https://conference.quickom.com/dashboard/setting | Empty |
