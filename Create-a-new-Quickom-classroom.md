@@ -13,9 +13,9 @@
 
 | Setting  | Description | Default |
 | ------------- | ------------- | ------------- |
-| When | Set the day, month, year, hour and minute in your classroom |  |
+| When | Set the day, month, year, hour and minute of your classroom |  |
 | Duration (Minutes) | How long your classroom will last |  |
-| Password | Setting a password for your meeting will require users to enter the password before joining | Empty |
+| Password | Setting a password for your classroom will require users to enter the password before joining | Empty |
 
 
 6. Open the newly created classroom
