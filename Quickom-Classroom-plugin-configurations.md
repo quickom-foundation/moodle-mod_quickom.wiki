@@ -14,7 +14,7 @@ These settings define the defaults for all new Quickom classrooms.
 
 | Setting  | Description | Default |
 | ------------- | ------------- | ------------- |
-| Host video |  | Yes |
-| Participants video |  | Yes |
-| Enable join before host |  | No |
+| Host video | Choose whether the host's video should be on or off when entering the classroom | Yes |
+| Participants video | Choose whether a participant's video should be on or off when entering the classroom | Yes |
+| Enable join before host | Allows attenders to join the classroom before the host starts or joins the classroom. | No |
 
