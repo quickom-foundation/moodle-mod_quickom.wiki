@@ -9,6 +9,9 @@ Configurations for the Quickom plugin can be found at: **Site Administration** >
 | First able to join | The earliest a user can join a classroom (minutes before start) | Empty |
 
 
+***
+
+
 **Default Quickom settings**
 
 These settings define the defaults for all new Quickom classrooms.
